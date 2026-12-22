@@ -1,0 +1,14 @@
+.img-checkered {
+  background-color: #fff;
+  background-image: repeating-conic-gradient(#ccc 0% 25%, #fff 0% 50%);
+  background-size: 20px 20px;
+}
+
+.img-full {
+  width: 100%;
+  display: block;
+}
+
+.img-crisp {
+  image-rendering: crisp-edges;
+}
