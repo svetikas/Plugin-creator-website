@@ -8,8 +8,6 @@ Generally, animations consist of 2 parts:
 - **Animation draft**, that defines an animation that we can reuse.
 - **Animation array**, that is defined on a building that includes defined animation drafts.
 
-<!-- TODO: make this more in depth-->
-
 First of all, let's define our animation draft:
 ```json
 [
@@ -60,6 +58,8 @@ The [Domkisas Embassy](https://forum.theotown.com/plugins/list?term=%3A198) plug
 
 You may download the plugin animation code here:</br>
 [:material-file-download: embassy.zip](../assets/guides/animation/embassy.zip)
+
+Related guides: [Aligning frames](frame-alignment.md) for the frame attributes used in animations, and [Multi-frame night animations](multi-frame-night-animations.md) for buildings whose frames each need their own night animation.
 
 <sub>
 This page has been adapted from
