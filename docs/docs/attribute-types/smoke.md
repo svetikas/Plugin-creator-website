@@ -10,3 +10,5 @@
     "frames": [] // this is target frames, not the regular frames, it's an int array
 }]
 ```
+
+See the [Smoke guide](../guides/smoke.md) for the built-in smoke drafts.

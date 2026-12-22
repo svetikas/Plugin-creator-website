@@ -34,7 +34,7 @@ definitions.
 The frames are taken from a sprite sheet that contains two rows of 16 frames
 each:
 
-![](../assets/guides/wires-and-pipes/wires.png){: style="width:100%; background-color:black;"}
+![](../assets/guides/wires-and-pipes/wires.png){: .img-checkered .img-crisp .img-full }
 
 Besides `spacing` and `max spacing`, the wire draft also exposes attributes
 such as `power`, `water`, `energy radius` and `super conductive`.
@@ -55,7 +55,7 @@ The pipe definition looks like this:
 ]
 ```
 
-![](../assets/guides/wires-and-pipes/pipes.png){: style="width:100%; background-color:black;"}
+![](../assets/guides/wires-and-pipes/pipes.png){: .img-checkered .img-crisp .img-full }
 
 <sub>
 This page has been adapted from

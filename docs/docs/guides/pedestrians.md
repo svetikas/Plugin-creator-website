@@ -29,7 +29,7 @@ A new plugin type "pedestrian" was added to define pedestrians. Here's how a plu
 ```
 using an image like that:
 
-![](../assets/guides/pedestrians/image2.png){: style="width:25%;image-rendering:crisp-edges;"}
+![](../assets/guides/pedestrians/image2.png){: .img-crisp style="width:25%;"}
 
 This pedestrian type would spawn automatically for all rci types and levels in the game. You can define how likely the pedestrian will spawn for certain types/levels using the following attributes:
 

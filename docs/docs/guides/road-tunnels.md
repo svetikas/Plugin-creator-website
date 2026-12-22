@@ -1,6 +1,6 @@
 # Road tunnels
 
-See [here](https://forum.theotown.com/viewtopic.php?f=41&t=2964) on how to create road plugins.
+See the [Roads guide](roads.md) on how to create road plugins.
 
 To add tunnel support to a road it's sufficient to add the following code to the plugin:
 ```json

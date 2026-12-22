@@ -85,27 +85,27 @@ Here are some templates for you for the base of different sizes:
 <!-- Do not tabulate these or it breaks-->
 <div class="grid cards" markdown="block">
 <figure markdown="block">
-![1x1 template](../images/1x1_template.png){: style="width:256px;height:128px;image-rendering:crisp-edges;"}
+![1x1 template](../assets/resources/building-templates/1x1.png){: style="width:256px;height:128px;image-rendering:crisp-edges;"}
 <figcaption>1x1 template</figcaption>
 </figure>
 
 <figure markdown="block">
-![2x2 template](../images/2x2_template.png){: style="width:256px;height:128px;image-rendering:crisp-edges;"}
+![2x2 template](../assets/resources/building-templates/2x2.png){: style="width:256px;height:128px;image-rendering:crisp-edges;"}
 <figcaption>2x2 template</figcaption>
 </figure>
 
 <figure markdown="block">
-![3x3 template](../images/3x3_template.png){: style="width:256px;height:128px;image-rendering:crisp-edges;"}
+![3x3 template](../assets/resources/building-templates/3x3.png){: style="width:256px;height:128px;image-rendering:crisp-edges;"}
 <figcaption>3x3 template</figcaption>
 </figure>
 
 <figure markdown="block">
-![4x4 template](../images/4x4_template.png){: style="width:256px;height:128px;image-rendering:crisp-edges;"}
+![4x4 template](../assets/resources/building-templates/4x4.png){: style="width:256px;height:128px;image-rendering:crisp-edges;"}
 <figcaption>4x4 template</figcaption>
 </figure>
 </div>
 
-[Here](https://forum.theotown.com/viewtopic.php?f=41&t=3207) we have a list of base templates that contains even bigger sizes.
+You may find a list of base templates with bigger sizes [here](../resources/building-templates.md).
 
 **Please use only self-created buildings for your TheoTown plug-ins!**
 

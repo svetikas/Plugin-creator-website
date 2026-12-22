@@ -1,4 +1,4 @@
-# Custom loading texts/topics
+# Loading topics
 
 !!! info "Added in version 1.10.22"
 
@@ -22,9 +22,6 @@ It's as simple as that:
 The optional `weight` attribute can be used to specify the likelihood of that topic to be shown relative to other topics. The default value is 1. A value of 2 would make it two times more likely for the topic to be shown.
 
 The optional `color` attribute can be used specify a custom color for you topic. By default the game will use yellow to draw the topic.
-
-!!! warning "Warning"
-    Be careful to use a reasonable weight, otherwise your plugins may not get approved.
 
 <sub>
 This page has been adapted from

@@ -95,6 +95,8 @@ Once that's done, reference the animation from the building and you should be go
 
 There we go, now we have a working rotation aware building with rotation aware functionality. You may also use `"frame": index` in your animation object for greater control and other attributes as documented by the animation attribute object and the draft.
 
+If different frames (or rotations) each need their own night animation, see the [Multi-frame night animations guide](multi-frame-night-animations.md).
+
 ## Android Video tutorial by FVI
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/1LzUVtXNfsQ?si=BC1nOHVbPbSuipr_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
