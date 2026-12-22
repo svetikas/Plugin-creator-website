@@ -1,6 +1,7 @@
 site_name: TheoTown plugin system
 use_directory_urls: true
 site_url: https://pca.svetikas.lt/docs/
+copyright: Unofficial documentation run by JustAnyone, not operated by the TheoTown team.
 theme:
   name: material
   features:
